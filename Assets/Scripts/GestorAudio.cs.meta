@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: ca11fefcc54a38e4cb7e0d39b99b07fa
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - ambiente: {fileID: 8300000, guid: d12c3446bbb6cd0428025cce866a19e7, type: 3}
+  - pasos: {fileID: 8300000, guid: 67f8f6b7298ca094983de7b5c2a937e2, type: 3}
+  - respiracion: {fileID: 8300000, guid: 2bb6eeef30937e0488514e7eaaaaaddf, type: 3}
+  - sonidoTio: {fileID: 8300000, guid: c8e3502423624cf47bc6f8977e816aba, type: 3}
+  - sonidoAtaque: {fileID: 8300000, guid: 944204d03bc503943935405b0e046203, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
